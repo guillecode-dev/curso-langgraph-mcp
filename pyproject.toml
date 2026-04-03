@@ -1,0 +1,48 @@
+[project]
+name = "curso-langgraph-mcp"
+version = "0.1.0"
+description = "Agentes de IA con LangGraph y MCP — Curso Udemy"
+requires-python = ">=3.11"
+dependencies = [
+    # Core
+    "langchain>=0.3",
+    "langchain-core>=0.3",
+    "langchain-community>=0.3",
+    "langgraph>=0.3",
+    # Proveedores LLM
+    "langchain-groq>=0.2",
+    "langchain-google-genai>=2.0",
+    "langchain-openai>=0.2",
+    # Utilidades
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+    "rich>=13.0",
+    "pydantic>=2.0",
+    # Módulo 2
+    "duckduckgo-search>=6.0",
+    "wikipedia>=1.4",
+    "arxiv>=2.1",
+    # Módulo 3 / Persistencia
+    "langgraph-checkpoint-sqlite>=2.0",
+    # Módulo 4 / Canales
+    "gradio>=5.0",
+    "streamlit>=1.40",
+    "twilio>=9.0",
+    "python-telegram-bot>=21.0",
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    # Módulo 5
+    "langchain-experimental>=0.3",   # PythonREPLTool
+    # Módulo 6 / RAG
+    "pypdf>=5.0",
+    "sentence-transformers>=3.0",
+    "chromadb>=0.5",
+    "faiss-cpu>=1.9",
+    # Módulo 7 / MCP
+    "langchain-mcp-adapters>=0.1",
+    "fastmcp>=2.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

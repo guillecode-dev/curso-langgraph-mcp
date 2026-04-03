@@ -1,0 +1,60 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# uv
+.uv/
+uv.lock
+
+# Variables de entorno (¡nunca subas tus API keys!)
+.env
+*.env
+
+# Bases de datos locales (generadas en las prácticas)
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+faiss_index/
+
+# Archivos generados por LangGraph Studio
+.langgraph_api/
+langgraph.db
+
+# IDEs
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Archivos de documentos de prueba (sube solo los de ejemplo)
+docs/
+*.pdf
+!**/ejemplo_*.pdf
+
+# Logs
+*.log
+logs/
+
+# Output de prácticas
+output/
+
+# Claude Code config local
+.claude/
+
+# Temario (archivo de planificación privado)
+*.xlsx
